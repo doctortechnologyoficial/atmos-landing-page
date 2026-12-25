@@ -1,7 +1,7 @@
 services:
-  atmos-web:
+  revendedor-web:
     build: .
-    container_name: atmos-landing-page
+    container_name: atmos-revendedor
     restart: unless-stopped
     ports:
-      - "3000:80"
+      - "3001:80"
